@@ -1,0 +1,32 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database and vector DB local storage
+*.db
+chroma_db/
+uploads/
+compliance_analyzer/static/reports/*.pdf
+
+# Environments
+.env
+.venv
+venv/
+ENV/
+env/
+
+# Node modules and build output
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
